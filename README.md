@@ -1,0 +1,2 @@
+# E2E AI INTERVIEW
+É um projecto onde coloco dois bots conversarem, onde existe um bot que é o entrevistador e outro é o entrevistado, a pessoa escolhe o cargo, e começa a entrevista até que a dois lados estejam satisfeitos o entrevistador (com questoes sobre o candidato) e o entrevistado (com questoes sobre a empresa)
